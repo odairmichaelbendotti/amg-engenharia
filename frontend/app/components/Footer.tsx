@@ -2,7 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { MapPin, Phone, Mail, Clock, Globe } from "lucide-react";
+import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { InstagramIcon, LinkedinIcon, FacebookIcon } from "./SocialIcons";
 
 const quickLinks = [
   { label: "Início", href: "/" },
@@ -13,22 +14,27 @@ const quickLinks = [
 ];
 
 const services = [
-  { label: "Engenharia Industrial", href: "/especialidades" },
-  { label: "Consultoria em Eficiência", href: "/especialidades" },
-  { label: "Gestão de Projetos", href: "/especialidades" },
-  { label: "Segurança do Trabalho", href: "/especialidades" },
-  { label: "Lean Construction", href: "/especialidades" },
-  { label: "Análise de Viabilidade", href: "/especialidades" },
+  { label: "Construção e ampliação de galpões", href: "/construcao-e-ampliacao" },
+  { label: "Infraestrutura industrial", href: "/infraestrutura-industrial" },
+  { label: "PPCI e sistema preventivo", href: "/ppci" },
+  { label: "Laudos e ensaios técnicos", href: "/laudos-e-ensaios" },
+  { label: "Qualificação térmica", href: "/qualificacao-termica" },
+  { label: "Projetos e administração de obras", href: "/especialidades" },
 ];
 
 const socialLinks = [
   {
-    icon: Globe,
+    icon: InstagramIcon,
+    label: "Instagram",
+    href: "https://www.instagram.com/amgsolucoesemengenharia/",
+  },
+  {
+    icon: LinkedinIcon,
     label: "LinkedIn",
     href: "https://www.linkedin.com/company/amg-solu%C3%A7%C3%B5es-em-engenharia/",
   },
   {
-    icon: Globe,
+    icon: FacebookIcon,
     label: "Facebook",
     href: "https://www.facebook.com/profile.php?id=100078754160251",
   },
@@ -53,8 +59,8 @@ export default function Footer() {
               />
             </Link>
             <p className="text-[var(--slate-400)] text-sm mb-6 leading-relaxed">
-              Soluções inteligentes em engenharia industrial com foco em
-              eficiência, inovação e resultados mensuráveis.
+              Engenharia civil industrial em Blumenau (SC): galpões,
+              infraestrutura industrial, PPCI, laudos e qualificação térmica.
             </p>
             <div className="flex gap-3">
               {socialLinks.map((social, index) => (
